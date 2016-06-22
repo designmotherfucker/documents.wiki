@@ -1,1 +1,4 @@
-Welcome to the documents wiki!
+Главное меню
+
+База данных
+Дизайн
